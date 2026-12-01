@@ -1,3 +1,3 @@
 symbol,company,action,effective_date,entry_date,entry_price,exit_date,exit_price,days_held,return_pct,nifty_return_pct,alpha_pct,status,planned_exit
-BSE,BSE Ltd.,IN,2026-09-30,2026-09-30,3092.0,2026-11-26,3990.4,57,29.06,14.43,14.63,OPEN,2027-09-30
-WIPRO,Wipro Ltd.,OUT,2026-09-30,2026-09-30,158.5,2026-11-26,196.54,57,24.0,14.43,9.57,OPEN,2027-09-30
+BSE,BSE Ltd.,IN,2026-09-30,2026-09-30,3092.0,2026-12-01,4126.0,62,33.44,14.57,18.87,OPEN,2027-09-30
+WIPRO,Wipro Ltd.,OUT,2026-09-30,2026-09-30,158.5,2026-12-01,193.18,62,21.88,14.57,7.31,OPEN,2027-09-30
