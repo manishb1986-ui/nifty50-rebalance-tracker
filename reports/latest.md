@@ -1,13 +1,12 @@
 # Nifty 50 Rebalance Tracker
-_Updated 2026-12-03 16:50 UTC._
+_Updated 2026-12-04 22:09 UTC._
 ## Status
 - Official list: **50 constituents** from `https://nsearchives.nseindia.com/content/indices/ind_nifty50list.csv`
 - Changes detected this run: **0**
-- New press releases mentioning Nifty 50: **2**
+- New press releases mentioning Nifty 50: **1**
 
 ## New NSE Indices press releases
-- [03 Dec 2026](https://niftyindices.com/Press_Release/ind_prs03122026.pdf) – effective 2026-09-07; IN: –; OUT: –
-- [03 Dec 2026](https://niftyindices.com/Press_Release/ind_prs03122026_1.pdf) – effective 2026-12-11; IN: –; OUT: –
+- [04 Dec 2026](https://niftyindices.com/Press_Release/ind_prs04122026.pdf) – effective 2026-12-09; IN: –; OUT: –
 
 ## Change log (latest first)
 | effective_date | action | symbol | company | status | announced_on | source |
