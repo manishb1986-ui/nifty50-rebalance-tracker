@@ -1,0 +1,33 @@
+name: Telegram test message
+
+# Manual only: Actions tab -> "Telegram test message" -> Run workflow.
+# Sends one message to TELEGRAM_CHAT_ID to confirm both secrets work.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Send test message
+        env:
+          PYTHONPATH: src
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: |
+          python -c "
+          import logging, sys
+          logging.basicConfig(level=logging.INFO)
+          from nifty50_tracker import notify
+          ok = notify.telegram('Test from nifty50-rebalance-tracker: Telegram alerts are working again.')
+          print('sent' if ok else 'FAILED - check TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID')
+          sys.exit(0 if ok else 1)
+          "
