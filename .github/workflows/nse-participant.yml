@@ -8,7 +8,12 @@ on:
     - cron: "30 17 * * 1-5"   # 23:00 IST
     - cron: "30 18 * * 1-5"   # 00:00 IST
     - cron: "15 1 * * 2-6"    # 06:45 IST next morning
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      resend_alert:
+        description: "Send the Telegram OI alert even if the date has not changed"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -33,6 +38,7 @@ jobs:
           PYTHONPATH: src
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          NSE_RESEND_ALERT: ${{ inputs.resend_alert && '1' || '' }}
         run: python -m nifty50_tracker nse-participant
       - name: Commit new files
         run: |

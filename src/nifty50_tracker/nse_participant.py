@@ -12,6 +12,7 @@ import csv
 import io
 import json
 import logging
+import os
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -150,15 +151,16 @@ def run(today: date | None = None) -> int:
     LATEST_JSON.write_text(json.dumps(result, indent=2), encoding="utf-8")
     log.info("participant data for %s written to %s", d_latest, LATEST_JSON)
 
-    if old.get("date") != result["date"] or (old.get("flows") is None and result["flows"]):
-        fii = result["positions"]["FII"]["fut"]
-        cli = result["positions"]["Client"]["fut"]
+    if (old.get("date") != result["date"] or (old.get("flows") is None and result["flows"])
+            or os.environ.get("NSE_RESEND_ALERT")):
         def chg(x):
             return "n/a" if x is None else f"{x:+,}"
-        notify.telegram(
-            f"NSE participant OI {d_latest:%d %b %Y}\n"
-            f"FII futures: long {fii[0]:,} ({chg(fii[1])}), short {fii[2]:,} ({chg(fii[3])}), "
-            f"net {fii[0] - fii[2]:+,}\n"
-            f"Retail futures: long {cli[0]:,} ({chg(cli[1])}), short {cli[2]:,} ({chg(cli[3])}), "
-            f"net {cli[0] - cli[2]:+,}")
+        lines = [f"NSE participant OI {d_latest:%d %b %Y}"]
+        for key, label in (("FII", "FII"), ("DII", "DII"), ("Client", "Retail"), ("Pro", "PRO")):
+            f = result["positions"].get(key, {}).get("fut")
+            if not f:
+                continue
+            lines.append(f"{label} futures: long {f[0]:,} ({chg(f[1])}), short {f[2]:,} ({chg(f[3])}), "
+                         f"net {f[0] - f[2]:+,}")
+        notify.telegram("\n".join(lines))
     return 0
