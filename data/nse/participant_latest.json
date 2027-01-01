@@ -1,156 +1,156 @@
 {
-  "date": "2026-12-31",
-  "prev_date": "2026-12-30",
-  "generated_at": "2027-01-01T20:30+05:30",
-  "source_oi": "https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_31122026.csv",
-  "source_vol": "https://nsearchives.nseindia.com/content/nsccl/fao_participant_vol_31122026.csv",
+  "date": "2027-01-01",
+  "prev_date": "2026-12-31",
+  "generated_at": "2027-01-02T02:55+05:30",
+  "source_oi": "https://nsearchives.nseindia.com/content/nsccl/fao_participant_oi_01012027.csv",
+  "source_vol": "https://nsearchives.nseindia.com/content/nsccl/fao_participant_vol_01012027.csv",
   "note": "Contracts. positions[leg] = [long, long_change, short, short_change]; Client = retail. All NSE index derivatives combined (no SENSEX).",
   "positions": {
     "Client": {
       "fut": [
-        172971,
-        224,
-        57631,
-        1417
+        171260,
+        -1711,
+        58852,
+        1221
       ],
       "call": [
-        3248290,
-        -132657,
-        3150723,
-        91103
+        3841370,
+        593080,
+        3787324,
+        636601
       ],
       "put": [
-        2532554,
-        525592,
-        2978468,
-        482923
+        3003793,
+        471239,
+        3381550,
+        403082
       ],
       "stock_fut": [
-        3253504,
-        -787,
-        219343,
-        7666
+        3258528,
+        5024,
+        227523,
+        8180
       ]
     },
     "DII": {
       "fut": [
-        36917,
-        381,
+        37432,
+        515,
         26166,
-        -2487
+        0
       ],
       "call": [
-        8396,
-        700,
-        1578,
-        400
+        8546,
+        150,
+        1748,
+        170
       ],
       "put": [
-        50971,
-        7230,
-        390,
-        -50
+        51348,
+        377,
+        640,
+        250
       ],
       "stock_fut": [
-        280794,
-        6717,
-        4451988,
-        19661
+        285222,
+        4428,
+        4443222,
+        -8766
       ]
     },
     "FII": {
       "fut": [
-        36515,
-        1742,
-        136004,
-        10618
+        37083,
+        568,
+        138445,
+        2441
       ],
       "call": [
-        481700,
-        46367,
-        685113,
-        -3993
+        503102,
+        21402,
+        687995,
+        2882
       ],
       "put": [
-        723421,
-        43540,
-        427290,
-        85561
+        708609,
+        -14812,
+        482072,
+        54782
       ],
       "stock_fut": [
-        3398549,
-        16776,
-        2682252,
-        -5634
+        3401661,
+        3112,
+        2689186,
+        6934
       ]
     },
     "Pro": {
       "fut": [
-        22469,
-        -180,
-        49071,
-        -7381
+        22411,
+        -58,
+        44723,
+        -4348
       ],
       "call": [
-        885410,
-        -15566,
-        786381,
-        -188666
+        897748,
+        12338,
+        773698,
+        -12683
       ],
       "put": [
-        769793,
-        74965,
-        670590,
-        82892
+        888442,
+        118649,
+        787929,
+        117339
       ],
       "stock_fut": [
-        744969,
-        4434,
-        324233,
-        5447
+        742303,
+        -2666,
+        327783,
+        3550
       ]
     }
   },
   "flows": {
     "Client": {
       "index_fut": [
-        31818,
-        33011,
-        -1193
+        20652,
+        23584,
+        -2932
       ],
-      "call_net": -223760,
-      "put_net": 42669,
-      "stock_fut_net": -8453
+      "call_net": -43521,
+      "put_net": 68157,
+      "stock_fut_net": -3156
     },
     "DII": {
       "index_fut": [
-        3793,
-        925,
-        2868
+        650,
+        135,
+        515
       ],
-      "call_net": 300,
-      "put_net": 7280,
-      "stock_fut_net": -12944
+      "call_net": -20,
+      "put_net": 127,
+      "stock_fut_net": 13194
     },
     "FII": {
       "index_fut": [
-        9114,
-        17990,
-        -8876
+        2673,
+        4546,
+        -1873
       ],
-      "call_net": 50360,
-      "put_net": -42021,
-      "stock_fut_net": 22410
+      "call_net": 18520,
+      "put_net": -69594,
+      "stock_fut_net": -3822
     },
     "Pro": {
       "index_fut": [
-        20863,
-        13662,
-        7201
+        11033,
+        6743,
+        4290
       ],
-      "call_net": 173100,
-      "put_net": -7928,
-      "stock_fut_net": -1013
+      "call_net": 25021,
+      "put_net": 1310,
+      "stock_fut_net": -6216
     }
   },
   "checks": {
